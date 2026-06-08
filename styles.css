@@ -1,0 +1,44 @@
+/* スクロールバー非表示 */
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+.hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* アクティブタブ */
+.active-tab {
+  color: #c15f3c !important;
+  border-bottom-color: #c15f3c !important;
+}
+
+/* 顧客カード 選択状態 */
+.customer-card.selected {
+  background: #fff;
+  border-color: #c15f3c !important;
+  box-shadow: 0 0 0 1px #c15f3c22;
+}
+
+/* ステータスバッジ */
+.status-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* カンバンカードのアクセントライン */
+.pipeline-card {
+  border-left-width: 3px !important;
+}
+.pipeline-card.deal-lead     { border-left-color: #9ca3af !important; }
+.pipeline-card.deal-proposal { border-left-color: #c15f3c !important; }
+.pipeline-card.deal-won      { border-left-color: #16a34a !important; }
+
+/* パイプライン列の背景 */
+.pipeline-col { background: #f9fafb; }
+
+/* フォーカスリング */
+input:focus, select:focus, textarea:focus {
+  --tw-ring-color: #c15f3c;
+  border-color: #c15f3c;
+}
